@@ -69,7 +69,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-stockholm-genom
   "name" : "StockholmGenomicRelatedPerson",
   "title" : "Stockholm Genomic Related Person",
   "status" : "draft",
-  "date" : "2026-12-21T15:02:51+00:00",
+  "date" : "2026-12-21T15:18:47+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -111,6 +111,28 @@ Andra representationer av profilen: [CSV](../StructureDefinition-stockholm-genom
     "element" : [{
       "id" : "RelatedPerson",
       "path" : "RelatedPerson"
+    },
+    {
+      "id" : "RelatedPerson.identifier",
+      "path" : "RelatedPerson.identifier",
+      "short" : "Identifierare för personen",
+      "definition" : "Identifierare som används för att koppla personen till rätt person i det genomikärendet.",
+      "mustSupport" : true
+    },
+    {
+      "id" : "RelatedPerson.identifier.type",
+      "path" : "RelatedPerson.identifier.type",
+      "mustSupport" : true
+    },
+    {
+      "id" : "RelatedPerson.identifier.system",
+      "path" : "RelatedPerson.identifier.system",
+      "min" : 1
+    },
+    {
+      "id" : "RelatedPerson.identifier.value",
+      "path" : "RelatedPerson.identifier.value",
+      "min" : 1
     },
     {
       "id" : "RelatedPerson.patient",

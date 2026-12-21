@@ -14,7 +14,7 @@
   "name" : "RegionStockholmFHIRIGTemplate",
   "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
   "status" : "draft",
-  "date" : "2026-12-21T15:02:51+00:00",
+  "date" : "2026-12-21T15:18:47+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",

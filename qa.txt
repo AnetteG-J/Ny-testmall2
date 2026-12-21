@@ -3,7 +3,7 @@ RegionStockholmFHIRIGTemplate : Validation Results
 
 err = 0, warn = 4, info = 13, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Mon Dec 21 15:03:22 UTC 2026. FHIR version 4.0.1 for regionstockholm.Ny-testmall2.Ny-testmall2#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2)
+Generated Mon Dec 21 15:19:48 UTC 2026. FHIR version 4.0.1 for regionstockholm.Ny-testmall2.Ny-testmall2#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2)
  Build Errors : 0 / 0 / 0
  /home/runner/work/Ny-testmall2/Ny-testmall2/fsh-generated/resources/ImplementationGuide-regionstockholm.Ny-testmall2.Ny-testmall2 : 0 / 0 / 3
  /home/runner/work/Ny-testmall2/Ny-testmall2/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1
