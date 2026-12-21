@@ -12,7 +12,7 @@
   <name value="RegionStockholmFHIRIGTemplate"/>
   <title value="Region Stockholm FHIR Implementation Guide Ny-testmall2"/>
   <status value="draft"/>
-  <date value="2026-12-21T14:01:39+00:00"/>
+  <date value="2026-12-21T14:05:21+00:00"/>
   <publisher value="Region Stockholm"/>
   <contact>
     <name value="Region Stockholm"/>
@@ -323,17 +323,6 @@
       </reference>
       <name value="Stockholm Genomic Patient"/>
       <description value="Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/stockholm-genomic-procedure-laboratory-process"/>
-      </reference>
-      <name value="Stockholm Genomic ProcedureLaboratory Process"/>
-      <description value="Represents the laboratory phase of a genomic case and ties together library preparation and nucleic acid sequencing for a specimen. A single genomic study can include multiple laboratory process instances."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

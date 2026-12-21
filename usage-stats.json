@@ -15,12 +15,6 @@
         "title": "Stockholm Genomic Patient"
       }
     ],
-    "Procedure": [
-      {
-        "url": "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-procedure-laboratory-process",
-        "title": "Stockholm Genomic ProcedureLaboratory Process"
-      }
-    ],
     "RelatedPerson": [
       {
         "url": "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-related-person",
