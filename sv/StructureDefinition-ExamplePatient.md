@@ -65,7 +65,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-ExamplePatient.
   "name" : "ExamplePatient",
   "title" : "Example Patient",
   "status" : "draft",
-  "date" : "2026-12-21T13:38:44+00:00",
+  "date" : "2026-12-21T13:43:11+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -74,7 +74,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-ExamplePatient.
       "value" : "https://www.regionstockholm.se"
     }]
   }],
-  "description" : "A minimal example profile demonstrating how to define a FHIR profile in this guide.",
+  "description" : "A minimal example profile demonstrating how to define a FHIR profile in the guide.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

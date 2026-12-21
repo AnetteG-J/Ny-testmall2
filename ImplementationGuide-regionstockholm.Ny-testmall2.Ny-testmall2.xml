@@ -12,7 +12,7 @@
   <name value="RegionStockholmFHIRIGTemplate"/>
   <title value="Region Stockholm FHIR Implementation Guide Ny-testmall2"/>
   <status value="draft"/>
-  <date value="2026-12-21T13:38:44+00:00"/>
+  <date value="2026-12-21T13:43:11+00:00"/>
   <publisher value="Region Stockholm"/>
   <contact>
     <name value="Region Stockholm"/>
@@ -300,7 +300,7 @@
         <reference value="StructureDefinition/ExamplePatient"/>
       </reference>
       <name value="Example Patient"/>
-      <description value="A minimal example profile demonstrating how to define a FHIR profile in this guide."/>
+      <description value="A minimal example profile demonstrating how to define a FHIR profile in the guide."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

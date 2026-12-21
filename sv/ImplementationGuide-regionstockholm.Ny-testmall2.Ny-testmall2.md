@@ -14,7 +14,7 @@
   "name" : "RegionStockholmFHIRIGTemplate",
   "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
   "status" : "draft",
-  "date" : "2026-12-21T13:38:44+00:00",
+  "date" : "2026-12-21T13:43:11+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -402,7 +402,7 @@
         "reference" : "StructureDefinition/ExamplePatient"
       },
       "name" : "Example Patient",
-      "description" : "A minimal example profile demonstrating how to define a FHIR profile in this guide.",
+      "description" : "A minimal example profile demonstrating how to define a FHIR profile in the guide.",
       "exampleBoolean" : false
     },
     {
