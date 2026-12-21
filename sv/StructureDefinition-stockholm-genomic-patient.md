@@ -65,7 +65,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-stockholm-genom
   "name" : "StockholmGenomicPatient",
   "title" : "Stockholm Genomic Patient",
   "status" : "draft",
-  "date" : "2026-12-21T13:55:33+00:00",
+  "date" : "2026-12-21T14:01:39+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",

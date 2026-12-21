@@ -11,7 +11,7 @@
   "name" : "RegionStockholmFHIRIGTemplate",
   "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
   "status" : "draft",
-  "date" : "2026-12-21T13:55:33+00:00",
+  "date" : "2026-12-21T14:01:39+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -420,6 +420,42 @@
       },
       "name" : "Stockholm Genomic Patient",
       "description" : "Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/stockholm-genomic-procedure-laboratory-process"
+      },
+      "name" : "Stockholm Genomic ProcedureLaboratory Process",
+      "description" : "Represents the laboratory phase of a genomic case and ties together library preparation and nucleic acid sequencing for a specimen. A single genomic study can include multiple laboratory process instances.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/stockholm-genomic-related-person"
+      },
+      "name" : "Stockholm Genomic Related Person",
+      "description" : "The related person profile is used to represent the relationship between the proband and another biological relative. The profile is linked from Patient.link on the proband patient record, and the RelatedPerson resource itself points back to the patient and describes the relationship to the other person.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/stockholm-genomic-specimen"
+      },
+      "name" : "Stockholm Genomic Specimen",
+      "description" : "Profile to store the data about the specimen used in the genomic study. It is also used to relate both procedures and result files to a certain specimen.",
       "exampleBoolean" : false
     }],
     "page" : {

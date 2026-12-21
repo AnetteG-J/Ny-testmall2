@@ -18,4 +18,25 @@
   "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-patient",
   "version" : "0.1.0",
   "name" : "StockholmGenomicPatient"
+},
+{
+  "id" : "stockholm-genomic-procedure-laboratory-process",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-procedure-laboratory-process",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureLaboratoryProcess"
+},
+{
+  "id" : "stockholm-genomic-related-person",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-related-person",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicRelatedPerson"
+},
+{
+  "id" : "stockholm-genomic-specimen",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-specimen",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicSpecimen"
 }]

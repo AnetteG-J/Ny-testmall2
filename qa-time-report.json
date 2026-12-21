@@ -1,43 +1,48 @@
 {
-  "date" : "Mon, 21 Dec, 2026 13:55:33 +0000",
+  "date" : "Mon, 21 Dec, 2026 14:01:39 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-regionstockholm.Ny-testmall2.Ny-testmall2.json",
-    "size" : 4689,
+    "size" : 6087,
     "processes" : [{
       "activity" : "load",
-      "start" : 22,
-      "length" : 12
+      "start" : 20,
+      "length" : 16
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 24,
-      "length" : 11
+      "start" : 21,
+      "length" : 15
     },
     {
       "activity" : "generateNarratives",
-      "start" : 24,
-      "length" : 157
+      "start" : 21,
+      "length" : 65
     },
     {
       "activity" : "validate",
-      "start" : 26,
-      "length" : 1953
+      "start" : 24,
+      "length" : 1889
     },
     {
       "activity" : "generate1",
-      "start" : 28,
-      "length" : 113
+      "start" : 26,
+      "length" : 73
     },
     {
       "activity" : "generate2",
-      "start" : 31,
-      "length" : 64
+      "start" : 29,
+      "length" : 104
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 41,
-      "length" : 4
+      "start" : 43,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 48,
+      "length" : 1
     }]
   },
   {
@@ -45,42 +50,37 @@
     "size" : 515,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 22,
+      "start" : 20,
       "length" : 3
     },
     {
       "activity" : "load-configure",
-      "start" : 23,
-      "length" : 2
+      "start" : 21,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 24,
-      "length" : 306
+      "start" : 21,
+      "length" : 322
     },
     {
       "activity" : "validate",
-      "start" : 28,
-      "length" : 6
+      "start" : 26,
+      "length" : 7
     },
     {
       "activity" : "generate1",
-      "start" : 29,
+      "start" : 26,
       "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 31,
-      "length" : 19
+      "start" : 29,
+      "length" : 25
     },
     {
       "activity" : "generateExampleZip",
-      "start" : 41,
-      "length" : 1
-    },
-    {
-      "activity" : "generateExampleZip",
-      "start" : 41,
+      "start" : 42,
       "length" : 1
     }]
   },
@@ -89,67 +89,72 @@
     "size" : 1503,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 22,
-      "length" : 3
+      "start" : 20,
+      "length" : 4
     },
     {
       "activity" : "load",
-      "start" : 22,
-      "length" : 7
+      "start" : 20,
+      "length" : 9
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 22,
-      "length" : 56
+      "start" : 20,
+      "length" : 83
     },
     {
-      "activity" : "loadDepInfo",
-      "start" : 24,
+      "activity" : "load-configure",
+      "start" : 21,
+      "length" : 1
+    },
+    {
+      "activity" : "loadInfo",
+      "start" : 21,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 24,
-      "length" : 1351
+      "start" : 21,
+      "length" : 437
     },
     {
       "activity" : "validate",
-      "start" : 25,
-      "length" : 593
+      "start" : 22,
+      "length" : 1
     },
     {
-      "activity" : "checkConformanceResources",
-      "start" : 28,
-      "length" : 1
+      "activity" : "validate",
+      "start" : 22,
+      "length" : 628
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 28,
-      "length" : 1
+      "start" : 26,
+      "length" : 2
     },
     {
       "activity" : "generate1",
+      "start" : 26,
+      "length" : 143
+    },
+    {
+      "activity" : "generate2",
       "start" : 29,
-      "length" : 118
+      "length" : 1723
     },
     {
       "activity" : "generate2",
-      "start" : 31,
-      "length" : 1217
-    },
-    {
-      "activity" : "generate2",
-      "start" : 33,
-      "length" : 1578
+      "start" : 34,
+      "length" : 1288
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 41,
-      "length" : 17
+      "start" : 43,
+      "length" : 10
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 44,
+      "start" : 48,
       "length" : 1
     }]
   },
@@ -158,62 +163,229 @@
     "size" : 3354,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 22,
-      "length" : 3
+      "start" : 20,
+      "length" : 5
     },
     {
       "activity" : "load",
-      "start" : 22,
-      "length" : 10
+      "start" : 20,
+      "length" : 8
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 22,
-      "length" : 66
+      "start" : 20,
+      "length" : 73
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 21,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 25,
-      "length" : 36
+      "start" : 22,
+      "length" : 81
     },
     {
       "activity" : "validate",
-      "start" : 26,
-      "length" : 228
+      "start" : 23,
+      "length" : 322
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 28,
+      "start" : 26,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 29,
-      "length" : 94
+      "start" : 27,
+      "length" : 133
     },
     {
       "activity" : "generate2",
-      "start" : 32,
-      "length" : 593
+      "start" : 31,
+      "length" : 703
     },
     {
       "activity" : "generate2",
       "start" : 35,
-      "length" : 175
+      "length" : 238
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 41,
-      "length" : 8
+      "start" : 43,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-stockholm-genomic-procedure-laboratory-process.json",
+    "size" : 6041,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 20,
+      "length" : 9
     },
     {
-      "activity" : "scanProfilesForR5",
-      "start" : 44,
+      "activity" : "load",
+      "start" : 20,
+      "length" : 12
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 108
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 112
+    },
+    {
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 441
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 26,
       "length" : 1
     },
     {
+      "activity" : "scanForUsageStats",
+      "start" : 26,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 27,
+      "length" : 190
+    },
+    {
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1040
+    },
+    {
+      "activity" : "generate2",
+      "start" : 35,
+      "length" : 305
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 43,
+      "length" : 20
+    },
+    {
       "activity" : "scanExamplesForR5",
-      "start" : 44,
+      "start" : 48,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-stockholm-genomic-related-person.json",
+    "size" : 1879,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 20,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 36
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 32
+    },
+    {
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 108
+    },
+    {
+      "activity" : "generate1",
+      "start" : 27,
+      "length" : 56
+    },
+    {
+      "activity" : "generate2",
+      "start" : 33,
+      "length" : 334
+    },
+    {
+      "activity" : "generate2",
+      "start" : 36,
+      "length" : 95
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 43,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-stockholm-genomic-specimen.json",
+    "size" : 5214,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 20,
+      "length" : 7
+    },
+    {
+      "activity" : "load",
+      "start" : 20,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 20,
+      "length" : 156
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 22,
+      "length" : 83
+    },
+    {
+      "activity" : "validate",
+      "start" : 24,
+      "length" : 400
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 26,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 27,
+      "length" : 171
+    },
+    {
+      "activity" : "generate2",
+      "start" : 33,
+      "length" : 829
+    },
+    {
+      "activity" : "generate2",
+      "start" : 36,
+      "length" : 260
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 43,
+      "length" : 19
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 48,
       "length" : 1
     }]
   },
@@ -222,26 +394,21 @@
     "size" : 1777,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
   {
     "name" : "/fsh-generated/includes/fsh-link-references.md",
-    "size" : 195,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 33,
-      "length" : 1
-    }]
+    "size" : 484
   },
   {
     "name" : "/input/pagecontent/use-cases.md",
     "size" : 551,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
-      "length" : 1
+      "start" : 34,
+      "length" : 2
     }]
   },
   {
@@ -249,7 +416,7 @@
     "size" : 300,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
@@ -261,13 +428,8 @@
     "name" : "/input/pagecontent/expected-responses.md",
     "size" : 259,
     "processes" : [{
-      "activity" : "scan",
-      "start" : 24,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
@@ -280,7 +442,7 @@
     "size" : 1195,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
@@ -289,7 +451,7 @@
     "size" : 1591,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
@@ -298,8 +460,8 @@
     "size" : 2208,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
-      "length" : 1
+      "start" : 34,
+      "length" : 2
     }]
   },
   {
@@ -307,7 +469,7 @@
     "size" : 2869,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
@@ -316,7 +478,7 @@
     "size" : 614,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
@@ -329,38 +491,48 @@
     "size" : 489,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
   {
     "name" : "/input/pagecontent/information-basis.md",
-    "size" : 1214
-  },
-  {
-    "name" : "/input/pagecontent/error-handling.md",
-    "size" : 168,
+    "size" : 1214,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 33,
+      "start" : 34,
       "length" : 1
     }]
   },
   {
+    "name" : "/input/pagecontent/error-handling.md",
+    "size" : 168
+  },
+  {
     "name" : "/input/pagecontent/version-history.md",
-    "size" : 219
+    "size" : 219,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
   },
   {
     "name" : "/temp/pages/_includes/artifacts.xml",
     "size" : 216,
     "processes" : [{
-      "activity" : "generate2",
-      "start" : 33,
+      "activity" : "generateExampleZip",
+      "start" : 42,
       "length" : 1
     }]
   },
   {
     "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
-    "size" : 4240
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 34,
+      "length" : 1
+    }]
   }]
 }
