@@ -24,6 +24,7 @@
 ### Resource Profiles
 
 * [Example Patient](sv/StructureDefinition-ExamplePatient.md)
+* [Stockholm Genomic Patient](sv/StructureDefinition-stockholm-genomic-patient.md)
 
 ### ImplementationGuides
 

@@ -11,4 +11,11 @@
   "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/ExamplePatient",
   "version" : "0.1.0",
   "name" : "ExamplePatient"
+},
+{
+  "id" : "stockholm-genomic-patient",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/stockholm-genomic-patient",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicPatient"
 }]

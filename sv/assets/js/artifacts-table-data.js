@@ -17,6 +17,7 @@ window.artifactsTableData = {
     },
     "rows": [
       { "p":1, "gid":"-str-profile", "g":"Strukturer: Resursprofiler", "n":"Example Patient", "i":"ExamplePatient", "t":"StructureDefinition", "u":"StructureDefinition-ExamplePatient.html", "r":"StructureDefinition/ExamplePatient", "d":"<p>A minimal example profile demonstrating how to define a FHIR profile in the guide.</p>" },
+      { "p":1, "gid":"-str-profile", "g":"Strukturer: Resursprofiler", "n":"Stockholm Genomic Patient", "i":"stockholm-genomic-patient", "t":"StructureDefinition", "u":"StructureDefinition-stockholm-genomic-patient.html", "r":"StructureDefinition/stockholm-genomic-patient", "d":"<p>Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased.</p>" },
       { "p":2, "gid":"-ex-example", "g":"Exempel: Exempelinstanser", "n":"Example Patient Example", "i":"ExamplePatientExample", "t":"Patient", "u":"Patient-ExamplePatientExample.html", "r":"Patient/ExamplePatientExample", "d":"<p>A minimal example instance conforming to ExamplePatient.</p>" }
     ]
   }

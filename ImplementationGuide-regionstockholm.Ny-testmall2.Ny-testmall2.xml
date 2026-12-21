@@ -12,7 +12,7 @@
   <name value="RegionStockholmFHIRIGTemplate"/>
   <title value="Region Stockholm FHIR Implementation Guide Ny-testmall2"/>
   <status value="draft"/>
-  <date value="2026-12-21T13:43:11+00:00"/>
+  <date value="2026-12-21T13:55:33+00:00"/>
   <publisher value="Region Stockholm"/>
   <contact>
     <name value="Region Stockholm"/>
@@ -313,6 +313,17 @@
       <name value="Example Patient Example"/>
       <description value="A minimal example instance conforming to ExamplePatient."/>
       <exampleCanonical value="https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/ExamplePatient"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/stockholm-genomic-patient"/>
+      </reference>
+      <name value="Stockholm Genomic Patient"/>
+      <description value="Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased."/>
+      <exampleBoolean value="false"/>
     </resource>
     <page>
       <nameUrl value="toc.html"/>

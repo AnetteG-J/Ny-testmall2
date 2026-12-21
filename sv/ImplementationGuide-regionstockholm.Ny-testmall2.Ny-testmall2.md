@@ -14,7 +14,7 @@
   "name" : "RegionStockholmFHIRIGTemplate",
   "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
   "status" : "draft",
-  "date" : "2026-12-21T13:43:11+00:00",
+  "date" : "2026-12-21T13:55:33+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -420,6 +420,22 @@
       "name" : "Example Patient Example",
       "description" : "A minimal example instance conforming to ExamplePatient.",
       "exampleCanonical" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/ExamplePatient"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-stockholm-genomic-patient.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/stockholm-genomic-patient"
+      },
+      "name" : "Stockholm Genomic Patient",
+      "description" : "Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased.",
+      "exampleBoolean" : false
     }],
     "page" : {
       "nameUrl" : "toc.html",
