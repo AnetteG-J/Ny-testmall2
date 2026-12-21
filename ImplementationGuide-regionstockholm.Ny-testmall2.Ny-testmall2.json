@@ -11,7 +11,7 @@
   "name" : "RegionStockholmFHIRIGTemplate",
   "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
   "status" : "draft",
-  "date" : "2026-12-21T14:05:21+00:00",
+  "date" : "2026-12-21T14:23:26+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -420,6 +420,18 @@
       },
       "name" : "Stockholm Genomic Patient",
       "description" : "Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/stockholm-genomic-procedure-laboratory-process"
+      },
+      "name" : "Stockholm Genomic ProcedureLaboratory Process",
+      "description" : "Represents the laboratory phase of a genomic case and ties together library preparation and nucleic acid sequencing for a specimen. A single genomic study can include multiple laboratory process instances.",
       "exampleBoolean" : false
     },
     {
