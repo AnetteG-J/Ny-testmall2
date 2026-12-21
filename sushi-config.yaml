@@ -1,5 +1,5 @@
-id: regionstockholm.example.template
-canonical: https://pub.regionstockholm.se/fhir/implementationguide/template
+id: regionstockholm.Ny-testmall2.Ny-testmall2
+canonical: https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2
 name: RegionStockholmFHIRIGTemplate
 title: "Region Stockholm FHIR Implementation Guide Template"
 description: "Template for Region Stockholm FHIR Implementation Guides."
