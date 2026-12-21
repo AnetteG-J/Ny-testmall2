@@ -6,7 +6,7 @@
 
 * Exempel för denna Profil: [Patient/ExamplePatientExample](Patient-ExamplePatientExample.md)
 
-Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/regionstockholm.example.template|current/StructureDefinition/StructureDefinition-ExamplePatient.json)
+Du kan också kontrollera [användningar i FHIR IG-statistiken](https://packages2.fhir.org/xig/resource/regionstockholm.Ny-testmall2.Ny-testmall2|current/StructureDefinition/StructureDefinition-ExamplePatient.json)
 
 ### Formella vyer av profilinnehåll
 
@@ -60,12 +60,12 @@ Andra representationer av profilen: [CSV](../StructureDefinition-ExamplePatient.
 {
   "resourceType" : "StructureDefinition",
   "id" : "ExamplePatient",
-  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/ExamplePatient",
   "version" : "0.1.0",
   "name" : "ExamplePatient",
   "title" : "Example Patient",
   "status" : "draft",
-  "date" : "2026-12-21T13:05:53+00:00",
+  "date" : "2026-12-21T13:12:21+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",

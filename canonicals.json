@@ -1,14 +1,14 @@
 [{
-  "id" : "regionstockholm.example.template",
+  "id" : "regionstockholm.Ny-testmall2.Ny-testmall2",
   "type" : "ImplementationGuide",
-  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2",
   "version" : "0.1.0",
   "name" : "RegionStockholmFHIRIGTemplate"
 },
 {
   "id" : "ExamplePatient",
   "type" : "StructureDefinition",
-  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/StructureDefinition/ExamplePatient",
   "version" : "0.1.0",
   "name" : "ExamplePatient"
 }]
