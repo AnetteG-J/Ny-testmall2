@@ -6,8 +6,8 @@
   "status" : "draft",
   "package-id" : "regionstockholm.Ny-testmall2.Ny-testmall2",
   "ig-ver" : "0.1.0",
-  "date" : "Mon, 21 Dec, 2026 13:30:24 +0000",
-  "dateISO8601" : "2026-12-21T13:30:24+00:00",
+  "date" : "Mon, 21 Dec, 2026 13:38:44 +0000",
+  "dateISO8601" : "2026-12-21T13:38:44+00:00",
   "errs" : 0,
   "warnings" : 0,
   "hints" : 5,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 4,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 1049546752
+  "maxMemory" : 969855064
 }
