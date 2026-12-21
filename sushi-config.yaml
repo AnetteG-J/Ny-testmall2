@@ -1,8 +1,8 @@
 id: regionstockholm.Ny-testmall2.Ny-testmall2
 canonical: https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2
 name: RegionStockholmFHIRIGTemplate
-title: "Region Stockholm FHIR Implementation Guide Template"
-description: "Template for Region Stockholm FHIR Implementation Guides."
+title: "Region Stockholm FHIR Implementation Guide Ny-testmall2"
+description: "Testmall2 för Region Stockholm FHIR Implementation Guides."
 status: draft
 version: 0.1.0
 fhirVersion: 4.0.1
