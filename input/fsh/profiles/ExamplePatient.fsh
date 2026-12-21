@@ -2,7 +2,7 @@ Profile: ExamplePatient
 Parent: Patient
 Id: ExamplePatient
 Title: "Example Patient"
-Description: "A minimal example profile demonstrating how to define a FHIR profile in this guide."
+Description: "A minimal example profile demonstrating how to define a FHIR profile in the guide."
 
 * ^status = #draft
 * ^version = "0.1.0"
