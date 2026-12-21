@@ -1,4 +1,4 @@
-# Resource Region Stockholm FHIR Implementation Guide Template
+# Resource Region Stockholm FHIR Implementation Guide Ny-testmall2
 
 
 
@@ -12,9 +12,9 @@
   "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2",
   "version" : "0.1.0",
   "name" : "RegionStockholmFHIRIGTemplate",
-  "title" : "Region Stockholm FHIR Implementation Guide Template",
+  "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
   "status" : "draft",
-  "date" : "2026-12-21T13:12:21+00:00",
+  "date" : "2026-12-21T13:23:58+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -23,7 +23,7 @@
       "value" : "https://www.regionstockholm.se"
     }]
   }],
-  "description" : "Template for Region Stockholm FHIR Implementation Guides.",
+  "description" : "Testmall2 för Region Stockholm FHIR Implementation Guides.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

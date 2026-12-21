@@ -4,15 +4,15 @@
   <id value="regionstockholm.Ny-testmall2.Ny-testmall2"/>
   <language value="sv"/>
   <text>
-    <status value="generated"/><div xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv"><p class="res-header-id"><b>Genererad berättande text: ImplementationGuide regionstockholm.Ny-testmall2.Ny-testmall2</b></p><a name="regionstockholm.Ny-testmall2.Ny-testmall2"> </a><a name="hcregionstockholm.Ny-testmall2.Ny-testmall2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p></div><h2>RegionStockholmFHIRIGTemplate</h2><p>Den officiella URL:en för denna implementationsguide är: </p><pre>https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2</pre><div><p>Template for Region Stockholm FHIR Implementation Guides.</p>
+    <status value="generated"/><div xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv"><p class="res-header-id"><b>Genererad berättande text: ImplementationGuide regionstockholm.Ny-testmall2.Ny-testmall2</b></p><a name="regionstockholm.Ny-testmall2.Ny-testmall2"> </a><a name="hcregionstockholm.Ny-testmall2.Ny-testmall2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p></div><h2>RegionStockholmFHIRIGTemplate</h2><p>Den officiella URL:en för denna implementationsguide är: </p><pre>https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2</pre><div><p>Testmall2 för Region Stockholm FHIR Implementation Guides.</p>
 </div></div>
   </text>
   <url value="https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2"/>
   <version value="0.1.0"/>
   <name value="RegionStockholmFHIRIGTemplate"/>
-  <title value="Region Stockholm FHIR Implementation Guide Template"/>
+  <title value="Region Stockholm FHIR Implementation Guide Ny-testmall2"/>
   <status value="draft"/>
-  <date value="2026-12-21T13:12:21+00:00"/>
+  <date value="2026-12-21T13:23:58+00:00"/>
   <publisher value="Region Stockholm"/>
   <contact>
     <name value="Region Stockholm"/>
@@ -21,7 +21,7 @@
       <value value="https://www.regionstockholm.se"/>
     </telecom>
   </contact>
-  <description value="Template for Region Stockholm FHIR Implementation Guides."/>
+  <description value="Testmall2 för Region Stockholm FHIR Implementation Guides."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

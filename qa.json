@@ -1,13 +1,13 @@
 {
   "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2",
   "name" : "RegionStockholmFHIRIGTemplate",
-  "title" : "Region Stockholm FHIR Implementation Guide Template",
-  "description" : "Template for Region Stockholm FHIR Implementation Guides.",
+  "title" : "Region Stockholm FHIR Implementation Guide Ny-testmall2",
+  "description" : "Testmall2 för Region Stockholm FHIR Implementation Guides.",
   "status" : "draft",
   "package-id" : "regionstockholm.Ny-testmall2.Ny-testmall2",
   "ig-ver" : "0.1.0",
-  "date" : "Mon, 21 Dec, 2026 13:12:21 +0000",
-  "dateISO8601" : "2026-12-21T13:12:21+00:00",
+  "date" : "Mon, 21 Dec, 2026 13:23:58 +0000",
+  "dateISO8601" : "2026-12-21T13:23:58+00:00",
   "errs" : 0,
   "warnings" : 0,
   "hints" : 5,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 4,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 970678296
+  "maxMemory" : 927076088
 }

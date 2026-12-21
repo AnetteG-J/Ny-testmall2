@@ -1,4 +1,4 @@
-# REST-interaktioner och sökparametrar - Region Stockholm FHIR Implementation Guide Template v0.1.0
+# REST-interaktioner och sökparametrar - Region Stockholm FHIR Implementation Guide Ny-testmall2 v0.1.0
 
 ## REST-interaktioner och sökparametrar
 

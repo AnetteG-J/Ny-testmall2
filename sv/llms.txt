@@ -1,4 +1,4 @@
-# regionstockholm.Ny-testmall2.Ny-testmall2#0.1.0: Region Stockholm FHIR Implementation Guide Template(sv)
+# regionstockholm.Ny-testmall2.Ny-testmall2#0.1.0: Region Stockholm FHIR Implementation Guide Ny-testmall2(sv)
 
 ## Pages
 
@@ -27,7 +27,7 @@
 
 ### ImplementationGuides
 
-* [Region Stockholm FHIR Implementation Guide Template](ImplementationGuide-regionstockholm.Ny-testmall2.Ny-testmall2.md)
+* [Region Stockholm FHIR Implementation Guide Ny-testmall2](ImplementationGuide-regionstockholm.Ny-testmall2.Ny-testmall2.md)
 
 ### Examples
 

@@ -11,14 +11,14 @@
   fhir:Resource.language [ fhir:value "sv"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xml:lang=\"sv\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"sv\"><p class=\"res-header-id\"><b>Genererad berättande text: ImplementationGuide regionstockholm.Ny-testmall2.Ny-testmall2</b></p><a name=\"regionstockholm.Ny-testmall2.Ny-testmall2\"> </a><a name=\"hcregionstockholm.Ny-testmall2.Ny-testmall2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Språk: sv</p></div><h2>RegionStockholmFHIRIGTemplate</h2><p>Den officiella URL:en för denna implementationsguide är: </p><pre>https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2</pre><div><p>Template for Region Stockholm FHIR Implementation Guides.</p>\n</div></div>"
+     fhir:Narrative.div "<div xml:lang=\"sv\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"sv\"><p class=\"res-header-id\"><b>Genererad berättande text: ImplementationGuide regionstockholm.Ny-testmall2.Ny-testmall2</b></p><a name=\"regionstockholm.Ny-testmall2.Ny-testmall2\"> </a><a name=\"hcregionstockholm.Ny-testmall2.Ny-testmall2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Språk: sv</p></div><h2>RegionStockholmFHIRIGTemplate</h2><p>Den officiella URL:en för denna implementationsguide är: </p><pre>https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2</pre><div><p>Testmall2 för Region Stockholm FHIR Implementation Guides.</p>\n</div></div>"
   ] ;
   fhir:ImplementationGuide.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/Ny-testmall2/ImplementationGuide/regionstockholm.Ny-testmall2.Ny-testmall2"] ;
   fhir:ImplementationGuide.version [ fhir:value "0.1.0"] ;
   fhir:ImplementationGuide.name [ fhir:value "RegionStockholmFHIRIGTemplate"] ;
-  fhir:ImplementationGuide.title [ fhir:value "Region Stockholm FHIR Implementation Guide Template"] ;
+  fhir:ImplementationGuide.title [ fhir:value "Region Stockholm FHIR Implementation Guide Ny-testmall2"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-21T13:12:21+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-21T13:23:58+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Region Stockholm"] ;
   fhir:ImplementationGuide.contact [
      fhir:index -1 ;
@@ -29,7 +29,7 @@
        fhir:ContactPoint.value [ fhir:value "https://www.regionstockholm.se" ]
      ]
   ] ;
-  fhir:ImplementationGuide.description [ fhir:value "Template for Region Stockholm FHIR Implementation Guides."] ;
+  fhir:ImplementationGuide.description [ fhir:value "Testmall2 för Region Stockholm FHIR Implementation Guides."] ;
   fhir:ImplementationGuide.jurisdiction [
      fhir:index -1 ;
      fhir:CodeableConcept.coding [

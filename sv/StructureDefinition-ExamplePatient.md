@@ -1,4 +1,4 @@
-# Example Patient - Region Stockholm FHIR Implementation Guide Template v0.1.0
+# Example Patient - Region Stockholm FHIR Implementation Guide Ny-testmall2 v0.1.0
 
 ## Resursprofil: Example Patient 
 
@@ -65,7 +65,7 @@ Andra representationer av profilen: [CSV](../StructureDefinition-ExamplePatient.
   "name" : "ExamplePatient",
   "title" : "Example Patient",
   "status" : "draft",
-  "date" : "2026-12-21T13:12:21+00:00",
+  "date" : "2026-12-21T13:23:58+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
