@@ -1,4 +1,4 @@
-*Detta är beskrivningen av [Domännamn] inom [verksamhetsområde/tjänstedomän]. Denna Implementation Guide (IG) bygger på [FHIR-basversion och relevanta standarder] och följer de arkitekturella beslut och krav som anges i referenserna.*
+*Detta är beskrivningen av Region Stockholm Genomic data repository inom [verksamhetsområde/tjänstedomän]. Denna Implementationsguide (IG) bygger på Genomics Reporting Implementation Guide 4.0.0-cibuild - CI Build och följer de arkitekturella beslut och krav som anges i referenserna.*
 
 *Beskriv IG:ns syfte, omfattning och målgrupp. Förklara vilka krav den ställer på system som ska samverka och hur kraven uttrycks i de tekniska artefakterna (FHIR-profiler och StructureDefinitions).*
 
