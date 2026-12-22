@@ -1,4 +1,4 @@
-# Region Stockholm FHIR IG Template
+# Region Stockholm FHIR Implementation guide GDR
 
 This GitHub template provides a starting point for Region Stockholm FHIR Implementation Guides. It includes a sample FSH profile and instance, Swedish authoring pages, a Region Stockholm graphic profile, and GitHub Actions for validation, QA, branch builds, and release preparation.
 
