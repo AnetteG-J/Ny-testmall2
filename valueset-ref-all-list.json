@@ -12,8 +12,8 @@
     "uses" : {
     },
     "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
-    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person",
-    "StructureDefinition-ExamplePatient.html" : "Example Patient"
+    "StructureDefinition-ExamplePatient.html" : "Example Patient",
+    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/body-site",
@@ -97,8 +97,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
     "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
     "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person",
     "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process"
   },
@@ -114,8 +114,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
     "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
     "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person",
     "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process"
   },
@@ -131,10 +131,10 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
     "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
-    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person",
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
     "StructureDefinition-ExamplePatient.html" : "Example Patient",
+    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person",
     "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process"
   },
   {
